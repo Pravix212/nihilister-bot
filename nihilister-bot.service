@@ -1,6 +1,8 @@
 [Unit]
 Description=Nihilister Discord Bot
 After=network.target
+StartLimitIntervalSec=300
+StartLimitBurst=5
 
 [Service]
 Type=simple
@@ -8,7 +10,7 @@ User=root
 WorkingDirectory=/root/bot-publish
 ExecStart=/root/bot-publish/Nihilister
 Restart=always
-RestartSec=5
+RestartSec=10
 Environment=DOTNET_ENVIRONMENT=Production
 
 [Install]

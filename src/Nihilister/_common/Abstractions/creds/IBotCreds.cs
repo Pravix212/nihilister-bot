@@ -31,6 +31,7 @@ public interface IBotCreds
     string SteamApiKey { get; }
     string BraveSearchApiKey { get; }
     string LastFmApiKey { get; }
+    string FortniteApiKey { get; }
 }
 
 public interface IVotesSettings

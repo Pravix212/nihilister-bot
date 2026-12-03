@@ -31,6 +31,9 @@ src/Nihilister/data/creds.yml
 src/Nihilister/Command Errors*.txt
 src/Nihilister/data/NadekoBot.db*
 src/Nihilister/data/Nihilister.db*
+src/Nihilister/data/fortnite_accounts.json
+src/Nihilister/data/fortnite_key.bin
+src/Nihilister/data/fortnite_cache/
 
 # Created by https://www.gitignore.io/api/visualstudio,visualstudiocode,windows,linux,macos
 

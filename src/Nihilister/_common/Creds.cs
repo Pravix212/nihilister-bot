@@ -167,6 +167,12 @@ public sealed class Creds : IBotCreds
              """)]
     public string BraveSearchApiKey { get; set; }
 
+    [Comment("""
+             Fortnite-API.com API key. Obtain at https://dash.fortnite-api.com/
+             Used for .fnstats and other Fortnite commands.
+             """)]
+    public string FortniteApiKey { get; set; }
+
     public Creds()
     {
         Token = string.Empty;
@@ -196,6 +202,7 @@ public sealed class Creds : IBotCreds
         SteamApiKey = string.Empty;
         LastFmApiKey = string.Empty;
         BraveSearchApiKey = string.Empty;
+        FortniteApiKey = string.Empty;
     }
 
     public class DbOptions

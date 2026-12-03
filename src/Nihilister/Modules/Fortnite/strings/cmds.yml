@@ -1,0 +1,89 @@
+fnlogin:
+  desc: Sign in with your Epic Games account (1-click activation link via DM) to unlock Locker, Locker Value, V-Bucks, and automatic Stats.
+  ex:
+    - ''
+  params:
+    - {}
+fnlogout:
+  desc: Unlink your Epic Games account and revoke the stored device session.
+  ex:
+    - ''
+  params:
+    - {}
+fnlink:
+  desc: Link an Epic Games username for quick .fnstats lookups without signing in via Epic OAuth.
+  ex:
+    - 'Ninja'
+  params:
+    - epicName:
+        desc: Your Epic Games display name.
+fnstats:
+  desc: View Fortnite Battle Royale lifetime or seasonal stats with interactive mode and input breakdowns.
+  ex:
+    - ''
+    - 'season'
+    - 'Ninja'
+    - 'Ninja season'
+    - '@User'
+  params:
+    - input:
+        desc: Optional Epic username, @mention, and/or time window (lifetime or season).
+fnaccount:
+  desc: View your linked Epic Games account overview including live V-Bucks balance, Battle Pass level, refund tickets, and gifts.
+  ex:
+    - ''
+    - '@User'
+  params:
+    - user:
+        desc: Optional Discord user whose linked Epic account info to view.
+fnlocker:
+  desc: Generate a visual FN-Stats-style collage of your Fortnite locker (Outfits, Pickaxes, Back Blings, Gliders, Emotes, Wraps, OG/Exclusives).
+  ex:
+    - ''
+    - 'pickaxes'
+    - '@User skins'
+  params:
+    - input:
+        desc: Optional @mention and/or category (skins, pickaxes, backblings, gliders, emotes, wraps, og, rarest).
+fnvalue:
+  desc: Calculate your estimated Fortnite locker value in V-Bucks and USD along with rarity, OG exclusives, and rarest shop skins.
+  ex:
+    - ''
+    - '@User'
+  params:
+    - user:
+        desc: Optional Discord user whose locker value to check.
+fnshop:
+  desc: Browse today's live Fortnite Item Shop with visual section collages and V-Bucks prices.
+  ex:
+    - ''
+    - 'Featured'
+  params:
+    - sectionQuery:
+        desc: Optional shop section name filter.
+fncosmetic:
+  desc: Search any Fortnite cosmetic (skin, pickaxe, emote, glider, back bling, wrap) for rarity, set, intro season, and shop history.
+  ex:
+    - 'Renegade Raider'
+    - 'Aura'
+  params:
+    - query:
+        desc: The cosmetic name or ID to search for.
+fnmap:
+  desc: Display the current live Fortnite Battle Royale map with all named POIs and a random drop spot button.
+  ex:
+    - ''
+  params:
+    - {}
+fndrop:
+  desc: Pick a random named POI drop location from the current live Fortnite Battle Royale map.
+  ex:
+    - ''
+  params:
+    - {}
+fnnews:
+  desc: Display the latest in-game Fortnite Battle Royale news announcements.
+  ex:
+    - ''
+  params:
+    - {}
